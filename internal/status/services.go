@@ -57,7 +57,7 @@ var Services = []Service{
 	{ID: "website", Site: "changkun.de", Name: "Website", URL: "https://changkun.de/", Expect: 200, Contains: "Changkun Ou"},
 	{ID: "blog", Site: "changkun.de", Name: "Blog", URL: "https://changkun.de/blog/", Expect: 200},
 	{ID: "research", Site: "changkun.de", Name: "Research", URL: "https://changkun.de/research/", Expect: 200, Contains: "Changkun Ou"},
-	{ID: "books", Site: "changkun.de", Name: "Books", URL: "https://changkun.de/books/", Expect: 200, Contains: "<title>Books"},
+	{ID: "books", Site: "changkun.de", Name: "Books", URL: "https://changkun.de/books/", Expect: 200, Contains: "Books · Changkun Ou</title>"},
 	{ID: "modern-cpp", Site: "changkun.de", Name: "Modern C++", URL: "https://changkun.de/modern-cpp/", Expect: 200},
 	{ID: "bobook", Site: "changkun.de", Name: "Bayesian Optimization", URL: "https://changkun.de/bobook/", Expect: 200, Contains: "<title>Bayesian Optimization"},
 	{ID: "alignbook", Site: "changkun.de", Name: "AI Alignment", URL: "https://changkun.de/alignbook/", Expect: 200, Contains: "<title>AI Alignment"},
