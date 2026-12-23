@@ -61,7 +61,7 @@ var Services = []Service{
 	{ID: "modern-cpp", Site: "changkun.de", Name: "Modern C++", URL: "https://changkun.de/modern-cpp/", Expect: 200},
 	{ID: "bobook", Site: "changkun.de", Name: "Bayesian Optimization", URL: "https://changkun.de/bobook/", Expect: 200, Contains: "<title>Bayesian Optimization"},
 	{ID: "alignbook", Site: "changkun.de", Name: "AI Alignment", URL: "https://changkun.de/alignbook/", Expect: 200, Contains: "<title>AI Alignment"},
-	{ID: "unverifiable-world", Site: "changkun.de", Name: "Unverifiable World", URL: "https://changkun.de/unverifiable-world/", Expect: 200, Contains: "An Unverifiable World"},
+	{ID: "unverifiable-world", Site: "changkun.de", Name: "Unverifiable World", URL: "https://changkun.de/unverifiable-world/", Expect: 200, Contains: "这个无法验证的世界"},
 	{ID: "swedish-tutorial", Site: "changkun.de", Name: "Swedish Tutorial", URL: "https://changkun.de/swedish-tutorial/", Expect: 200, Contains: "瑞典语零基础教程"},
 	{ID: "german-tutorial", Site: "changkun.de", Name: "German Tutorial", URL: "https://changkun.de/german-tutorial/", Expect: 200, Contains: "德语零基础教程"},
 	{ID: "library", Site: "changkun.de", Name: "Library", URL: "https://changkun.de/library/", Expect: 200, Contains: ">Library</a>"},
